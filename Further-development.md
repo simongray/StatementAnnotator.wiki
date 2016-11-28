@@ -8,10 +8,12 @@ Using constituents
 -----------------
 Basic constituents:
 
-* noun phrase
-* verb phrase
-* prepositional phrase
+* noun phrase (NP)
+* verb phrase (VP)
+* prepositional phrase (PP)
 
 These basic constituents can be still be subdivided into subjects, objects, etc. based on attributes set.
+
+PPs are related to the other constituents as child nodes, so possibly note this relationship in the new structure?
 
 Possibility of using phrase-structure grammar parser to retrieve constituents?
