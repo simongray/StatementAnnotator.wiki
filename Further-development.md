@@ -14,6 +14,6 @@ Basic constituents:
 
 These basic constituents can be still be subdivided into subjects, objects, etc. based on attributes set.
 
-PPs are related to the other constituents as child nodes, so possibly note this relationship in the new structure?
+PPs are related to the other constituents as child nodes, so possibly note this relationship in the new structure? For example, a PP can be described as being adverbial when it describes a VP.
 
 Possibility of using phrase-structure grammar parser to retrieve constituents?
