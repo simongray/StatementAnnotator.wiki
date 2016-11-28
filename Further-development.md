@@ -17,3 +17,7 @@ These basic constituents can be still be subdivided into subjects, objects, etc.
 PPs are related to the other constituents as child nodes, so possibly note this relationship in the new structure? For example, a PP can be described as being adverbial when it describes a VP.
 
 Possibility of using phrase-structure grammar parser to retrieve constituents?
+
+Rethinking conjunctions
+-----------------------
+Conjunctions can involve both verbs, nouns, and adjectives. I should rethink how these fit into the new basic structure using constituents and how it makes most sense to represent them.
