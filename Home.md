@@ -9,4 +9,4 @@ Related projects
 
 Index
 =====
-[Further development](Further development)
+* [Further development](Further development)
